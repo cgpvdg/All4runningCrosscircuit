@@ -92,5 +92,29 @@
         ]
       }
     ]
+  },
+  {
+    "name": "Duincross Den Helder",
+    "date": "6 DECEMBER 2026",
+    "location": "DEN HELDER",
+    "groups": [
+      {
+        "photographer": "Sjoerd de Roos",
+        "albums": [
+          {
+            "title": "Jeugd",
+            "url": "https://myalbum.com/album/tHWbhRhY4kiinM"
+          },
+          {
+            "title": "Dames + trim heren",
+            "url": "https://myalbum.com/album/EqZG4W3XxzZvgf"
+          },
+          {
+            "title": "Heren + trim dames",
+            "url": "https://myalbum.com/album/gfAxn2v5cWnnsA"
+          }
+        ]
+      }
+    ]
   }
 ]
