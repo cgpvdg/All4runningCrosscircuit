@@ -1,5 +1,47 @@
 [
   {
+    "year": 2026,
+    "points": 170,
+    "entries": [
+      {
+        "name": "Miles van Malderen",
+        "category": "Jongens U8 t/m U10"
+      },
+      {
+        "name": "Jade Visser",
+        "category": "Meisjes U8 t/m U10"
+      },
+      {
+        "name": "Pepijn Smilda",
+        "category": "Mannen senioren"
+      },
+      {
+        "name": "Sarah Alders-Wiebers",
+        "category": "Vrouwen 35"
+      },
+      {
+        "name": "Charissa Bron-Czech",
+        "category": "Vrouwen 40"
+      },
+      {
+        "name": "Hanne Hofmans",
+        "category": "Vrouwen 50"
+      },
+      {
+        "name": "Audrey Breur",
+        "category": "Vrouwen 55"
+      },
+      {
+        "name": "Kees Portegijs",
+        "category": "Mannen 65+"
+      },
+      {
+        "name": "Ans Thole",
+        "category": "Vrouwen 65+"
+      }
+    ]
+  },
+  {
     "year": 2025,
     "points": 170,
     "entries": [
