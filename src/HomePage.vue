@@ -10,6 +10,14 @@ import flyer from './assets/flyer.png'
       <div class="eyebrow">ALL4RUNNING CROSSCIRCUIT</div>
     </section>
 
+    <section class="panel home-section home-intro" aria-labelledby="home-thanks-title">
+      <h2 id="home-thanks-title">Bedankt voor een prachtig All4running Crosscircuit!</h2>
+      <p>Vijf mooie crossen, volop sportieve strijd, uitdagende parcoursen en vooral veel loopplezier. Het All4running Crosscircuit zit er weer op! We willen alle organisaties, vrijwilligers en deelnemers bedanken voor hun inzet en enthousiasme. Samen hebben jullie er weer een geslaagde editie van gemaakt.</p>
+      <p>Wil je nog even nagenieten of je prestaties terugkijken? De <RouterLink to="/uitslagen">uitslagen</RouterLink> en <RouterLink to="/fotoalbum">foto's</RouterLink> van alle vijf de wedstrijden, evenals het <RouterLink to="/klassement">eindklassement</RouterLink>, zijn terug te vinden op onze website.</p>
+      <p>Speciale aandacht is er voor onze <strong><RouterLink to="/hall-of-fame">Hall of Fame</RouterLink></strong>. Hierin staan de deelnemers die het maximaal haalbare aantal punten in het klassement hebben behaald. Een knappe prestatie om trots op te zijn!</p>
+      <p>We hopen dat iedereen met plezier terugkijkt op deze editie en zien jullie graag volgend jaar weer aan de start bij het All4running Crosscircuit!</p>
+    </section>
+
     <figure class="home-flyer">
       <img :src="flyer" width="1115" height="770" alt="All4running Crosscircuit: 25 oktober Hollandia Parkcross, 8 november AVW Dijkgatboscross, 22 november SAV Cross, 6 december Noordkop Duincross en 13 december AV Hera St Georgecross. Prijzenpakket van ruim € 5.000,00." />
     </figure>
@@ -133,6 +141,11 @@ import flyer from './assets/flyer.png'
   max-width: 72ch;
   font-size: 1rem;
   line-height: 1.65;
+}
+
+.home-intro a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
 .home-intro > .home-intro-callout {
