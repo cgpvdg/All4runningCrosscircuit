@@ -1,6 +1,6 @@
 <script setup>
 import standings from './standings.json'
-const publishedAt = '2026-12-07T18:43:14+01:00'
+const publishedAt = '2026-12-13T13:15:31+01:00'
 const publicationLabel = new Intl.DateTimeFormat('nl-NL', { timeZone: 'Europe/Amsterdam', dateStyle: 'long', timeStyle: 'short' }).format(new Date(publishedAt))
 </script>
 
