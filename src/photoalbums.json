@@ -116,5 +116,24 @@
         ]
       }
     ]
+  },
+  {
+    "name": "St. Georgecross Spierdijk",
+    "date": "13 DECEMBER 2026",
+    "location": "SPIERDIJK",
+    "groups": [
+      {
+        "albums": [
+          {
+            "title": "Jeugd + Recreanten",
+            "url": "https://myalbum.com/album/QvPxesKUaAdX9C"
+          },
+          {
+            "title": "Heren + Dames",
+            "url": "https://myalbum.com/album/GnnkKezWVoXcKJ"
+          }
+        ]
+      }
+    ]
   }
 ]
